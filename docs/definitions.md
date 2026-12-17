@@ -2,13 +2,13 @@
 ## 1. Thuật ngữ nghiệp vụ     ← hàng đi, bao gửi đi, CT, TV
 ## 2. Mô tả dữ liệu theo nhóm
 
-### 2.1 Nhóm Hàng đi
+### 2.1. Nhóm Hàng đi
 
-**Nguồn:** dữ liệu thao tác gửi hàng của HUB, lấy mỗi ngày một lần. Dữ liệu trong repo là dữ liệu mô phỏng.
+**Nguồn:** Dữ liệu thao tác gửi hàng của HUB, lấy mỗi ngày một lần. Dữ liệu trong repo là dữ liệu mô phỏng.
 
 #### Phần 1. Mô tả cột
 
-**Dữ liệu thô: 1 dòng = ?** 1 đơn hoặc 1 bao. Các cột khác của file gốc không dùng trong báo cáo.
+**Dữ liệu thô: 1 dòng = ?** (1 đơn hoặc 1 bao). Các cột khác của file gốc không dùng trong báo cáo.
 
 | Cột | Kiểu dữ liệu | Ý nghĩa | Ví dụ |
 | --- | --- | --- | --- |
