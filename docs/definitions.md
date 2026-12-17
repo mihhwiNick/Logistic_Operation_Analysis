@@ -15,6 +15,7 @@
 | Mã vận đơn (MVĐ) | VARCHAR(20) | Mã định danh của dòng. Dòng đơn là dãy số; dòng bao là mã bao, bắt đầu bằng chữ B. | `862900000001`, `B000000001` |
 | Thuộc mã bao | VARCHAR(20), cho phép trống | Mã bao đang chứa đơn này. Trống nếu dòng là một bao, hoặc là kiện lẻ chưa đóng bao. | `B000000001` |
 | Bưu cục thao tác | NVARCHAR(100) | HUB thực hiện thao tác gửi; dòng thuộc HUB nào thì tính cho HUB đó. | `(HCM) HUB 2` |
+| Thời gian thao tác | DATETIME2(0) | Thời điểm quét. Một ca chạy từ 08:00 ngày N-1 đến 07:59 ngày N, và được tính là ngày báo cáo N-1. | `2026-12-16 13:06:12` |
 
 **Các loại dòng trong dữ liệu:**
 
